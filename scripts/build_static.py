@@ -170,8 +170,9 @@ def build_hero(theme: str) -> str:
         52%  { transform: translate(644px, 418px); }
         66%  { transform: translate(984px, 408px); }
         75%  { transform: translate(984px, 408px); }
-        88%  { transform: translate(1152px, 422px); opacity: 1; }
-        100% { transform: translate(1190px, 432px); opacity: 0; }
+        86%  { transform: translate(1112px, 408px); opacity: 1; }
+        95%  { transform: translate(1140px, 424px); opacity: 0; }
+        100% { transform: translate(1140px, 424px); opacity: 0; }
       }
       .cursor-b { animation: cursorB 5.2s cubic-bezier(.4,0,.2,1) infinite; }
       @keyframes cursorB {
@@ -180,8 +181,8 @@ def build_hero(theme: str) -> str:
         32%  { transform: translate(1124px, 356px); }
         56%  { transform: translate(1124px, 356px); }
         72%  { transform: translate(1140px, 358px); }
-        86%  { transform: translate(1150px, 400px); opacity: 1; }
-        100% { transform: translate(1188px, 418px); opacity: 0; }
+        86%  { transform: translate(1128px, 394px); opacity: 1; }
+        100% { transform: translate(1144px, 414px); opacity: 0; }
       }
       .click-ring { transform-box: fill-box; transform-origin: center; animation: clickRing 5.2s ease-out infinite; }
       @keyframes clickRing {
@@ -882,13 +883,13 @@ def build_cta(theme: str) -> str:
   @keyframes spin {{ to {{ transform: rotate(360deg); }} }}
   .cta-cursor {{ animation: ctaCursor 5.6s cubic-bezier(.4,0,.2,1) infinite; transform: translate(1096px, 102px); }}
   @keyframes ctaCursor {{
-    0%   {{ transform: translate(1156px, 186px); opacity: 0; }}
-    10%  {{ transform: translate(1132px, 162px); opacity: 1; }}
+    0%   {{ transform: translate(1136px, 186px); opacity: 0; }}
+    10%  {{ transform: translate(1124px, 162px); opacity: 1; }}
     32%  {{ transform: translate(1096px, 102px); }}
     58%  {{ transform: translate(1096px, 102px); }}
-    74%  {{ transform: translate(1112px, 106px); }}
-    90%  {{ transform: translate(1142px, 156px); opacity: 1; }}
-    100% {{ transform: translate(1162px, 182px); opacity: 0; }}
+    74%  {{ transform: translate(1110px, 106px); }}
+    90%  {{ transform: translate(1124px, 158px); opacity: 1; }}
+    100% {{ transform: translate(1136px, 184px); opacity: 0; }}
   }}
   .click-ring {{ transform-box: fill-box; transform-origin: center; animation: clickRing 5.6s ease-out infinite; }}
   @keyframes clickRing {{

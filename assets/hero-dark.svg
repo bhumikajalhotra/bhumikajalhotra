@@ -22,8 +22,9 @@
         52%  { transform: translate(644px, 418px); }
         66%  { transform: translate(984px, 408px); }
         75%  { transform: translate(984px, 408px); }
-        88%  { transform: translate(1152px, 422px); opacity: 1; }
-        100% { transform: translate(1190px, 432px); opacity: 0; }
+        86%  { transform: translate(1112px, 408px); opacity: 1; }
+        95%  { transform: translate(1140px, 424px); opacity: 0; }
+        100% { transform: translate(1140px, 424px); opacity: 0; }
       }
       .cursor-b { animation: cursorB 5.2s cubic-bezier(.4,0,.2,1) infinite; }
       @keyframes cursorB {
@@ -32,8 +33,8 @@
         32%  { transform: translate(1124px, 356px); }
         56%  { transform: translate(1124px, 356px); }
         72%  { transform: translate(1140px, 358px); }
-        86%  { transform: translate(1150px, 400px); opacity: 1; }
-        100% { transform: translate(1188px, 418px); opacity: 0; }
+        86%  { transform: translate(1128px, 394px); opacity: 1; }
+        100% { transform: translate(1144px, 414px); opacity: 0; }
       }
       .click-ring { transform-box: fill-box; transform-origin: center; animation: clickRing 5.2s ease-out infinite; }
       @keyframes clickRing {
