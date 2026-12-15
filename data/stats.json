@@ -1,0 +1,41 @@
+{
+  "login": "bhumikajalhotra",
+  "public_repos": 11,
+  "followers": 2,
+  "name": "Bhumika Jalhotra",
+  "contributions_1y": 170,
+  "current_streak": 1,
+  "longest_streak": 11,
+  "window": {
+    "from": "2025-12-15",
+    "to": "2026-12-15"
+  },
+  "window_start": "2025-12-15",
+  "owned_repos": 10,
+  "top_languages": [
+    {
+      "name": "TypeScript",
+      "percent": 59.3
+    },
+    {
+      "name": "JavaScript",
+      "percent": 28.7
+    },
+    {
+      "name": "C",
+      "percent": 6.1
+    },
+    {
+      "name": "CSS",
+      "percent": 5.9
+    }
+  ],
+  "latest_push": {
+    "repo": "halfstep",
+    "pushed_at": "2026-12-05T12:06:30Z",
+    "days_ago": 9
+  },
+  "generated_at": "2026-12-15T04:30:49Z",
+  "generated_date": "2026-12-15",
+  "source": "GitHub REST + GraphQL API"
+}
