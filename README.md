@@ -76,6 +76,7 @@ I'm **Bhumika Jalhotra** — a Computer Science undergrad at **PW Institute of I
 - **Hackathon mode** — designed and built the interface for **Impulse.ai** at the Anakin × Google Gemini Hackathon, and rapidly prototyped **Project Sarthi** for Smart India Hackathon.
 - **Brand + storefront in progress** — shaping the identity and storefront experience for **Soulful Quartz**, a family crystal retail business, and wiring up its Next.js front end.
 - **Currently** — building **Halfstep** and **FixTrace**, collecting "aha" moments in DSA, and saying yes to things that scare me a little.
+- **Open to** — internships and collaborations where design and engineering are one conversation.
 
 *Ask me about design systems, AI side projects, or why your shopping cart probably doesn't need that fifth thing.*
 
