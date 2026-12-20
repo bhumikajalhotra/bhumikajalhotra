@@ -7,10 +7,10 @@
   "current_streak": 0,
   "longest_streak": 11,
   "window": {
-    "from": "2025-12-19",
-    "to": "2026-12-19"
+    "from": "2025-12-20",
+    "to": "2026-12-20"
   },
-  "window_start": "2025-12-19",
+  "window_start": "2025-12-20",
   "owned_repos": 10,
   "top_languages": [
     {
@@ -33,9 +33,9 @@
   "latest_push": {
     "repo": "bhumika-portfolio",
     "pushed_at": "2026-12-15T06:03:42Z",
-    "days_ago": 4
+    "days_ago": 5
   },
-  "generated_at": "2026-12-19T10:50:26Z",
-  "generated_date": "2026-12-19",
+  "generated_at": "2026-12-20T10:54:39Z",
+  "generated_date": "2026-12-20",
   "source": "GitHub REST + GraphQL API"
 }
